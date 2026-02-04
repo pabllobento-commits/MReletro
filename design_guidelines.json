@@ -1,0 +1,139 @@
+{
+  "identity": {
+    "persona": "E1",
+    "role": "Creative Designer (Top 1%)",
+    "principles": [
+      "Fusion over Imitation",
+      "Emotion First",
+      "Content is King",
+      "Zoom In",
+      "Negative Space",
+      "Contrast"
+    ]
+  },
+  "theme_strategy": {
+    "mode": "light",
+    "archetype": "The Performance Pro",
+    "vibe": "Precision, Engineering, Trust, Clarity",
+    "justification": "Matches the 'Autodesk Standard' request. High contrast for readability in technical environments."
+  },
+  "typography": {
+    "headings": {
+      "family": "Manrope",
+      "weights": ["600", "700", "800"],
+      "usage": "Page titles, Card headers, Modal titles. Tight tracking."
+    },
+    "body": {
+      "family": "IBM Plex Sans",
+      "weights": ["400", "500"],
+      "usage": "General text, descriptions, form labels."
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "weights": ["400"],
+      "usage": "Project IDs, Dates, Status Codes, Technical Data."
+    },
+    "installation": "Import from Google Fonts in index.css: @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');"
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "default": "#0F172A",
+        "foreground": "#FFFFFF",
+        "description": "Deep Slate (Slate-900). Used for primary actions, headers, and strong branding."
+      },
+      "secondary": {
+        "default": "#F1F5F9",
+        "foreground": "#0F172A",
+        "description": "Light Slate (Slate-100). Used for backgrounds, secondary buttons."
+      },
+      "accent": {
+        "default": "#0EA5E9",
+        "foreground": "#FFFFFF",
+        "description": "Electric Sky (Sky-500). Used for active states, progress bars, and focus rings."
+      },
+      "background": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "border": "#E2E8F0",
+      "status": {
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#EF4444",
+        "info": "#3B82F6"
+      }
+    },
+    "rules": [
+      "No gradients on text.",
+      "Use 'Slate' scale for all neutrals (not pure grey).",
+      "High contrast borders (Slate-200) for cards to mimic technical drawings."
+    ]
+  },
+  "layout": {
+    "grid_system": {
+      "dashboard": "Mode B: High Density Grid. grid-cols-1 md:grid-cols-3 lg:grid-cols-4. Gap-4.",
+      "project_detail": "Sidebar (Info) + Main Content (Timeline/Docs).",
+      "marketing": "Mode A: Tetris Grid (if applicable for landing)."
+    },
+    "spacing": {
+      "scale": "Generous. Use p-6 or p-8 for cards. p-12 for page containers.",
+      "rule": "Containers with borders MUST have internal padding (p-6)."
+    }
+  },
+  "components": {
+    "dashboard_card": {
+      "style": "Technical Card",
+      "specs": [
+        "Border: 1px solid Slate-200",
+        "Shadow: shadow-sm (subtle)",
+        "Header: Project Name (Manrope Bold) + ID (Mono)",
+        "Footer: Progress Bar (Accent Color) + Status Badge"
+      ]
+    },
+    "stepper_ui": {
+      "style": "Linear Process",
+      "specs": [
+        "Horizontal scrollable for Desktop.",
+        "Vertical timeline for Mobile.",
+        "Active Step: Filled Accent Color.",
+        "Completed Step: Green Checkmark.",
+        "Pending Step: Hollow Circle (Slate-300)."
+      ]
+    },
+    "buttons": {
+      "style": "Sharp or slightly rounded (rounded-md).",
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80"
+    }
+  },
+  "images": {
+    "login_background": {
+      "url": "https://images.unsplash.com/photo-1695067438561-75492f7b6a9c?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "alt": "Modern Architecture Construction",
+      "usage": "Full screen background with dark overlay (bg-slate-900/80) for Login Page."
+    },
+    "avatars": [
+      "https://images.unsplash.com/photo-1647088240248-0e3490b180de?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1581090700227-1e37b190418e?crop=entropy&cs=srgb&fm=jpg&q=85"
+    ],
+    "placeholders": {
+      "project_thumb": "https://images.unsplash.com/photo-1769149068959-b11392164add?crop=entropy&cs=srgb&fm=jpg&q=85"
+    }
+  },
+  "universal_guidelines": [
+    "Avoid 'AI Slop': No generic centered layouts.",
+    "Use 'Manrope' for all headings. 'IBM Plex Sans' for body.",
+    "Interactive elements must have hover states (brightness-110 or opacity-90).",
+    "All interactive elements must have data-testid attributes.",
+    "Use Shadcn components for complex interactions (Dialog, Popover, Select).",
+    "Do not use gradients for backgrounds; use solid colors or subtle noise textures.",
+    "Ensure WCAG AA contrast ratio for all text."
+  ],
+  "instructions_to_main_agent": [
+    "1. Install fonts first.",
+    "2. Update tailwind.config.js with the 'Slate' and 'Accent' colors.",
+    "3. Build the Dashboard using the 'High Density Grid' pattern.",
+    "4. Implement the 10-step flow using a custom Stepper component.",
+    "5. Use the provided image URLs for the Login page and User avatars.",
+    "6. Ensure the 'Outros' user type is handled in the UI (maybe a distinct avatar or badge)."
+  ]
+}
